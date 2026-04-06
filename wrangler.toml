@@ -1,0 +1,13 @@
+name = "cf-ai-freshness-assistant"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Workers AI binding
+[ai]
+binding = "AI"
+
+# KV for conversation storage
+[[kv_namespaces]]
+binding = "CONVERSATIONS"
+id = "24c7c55cc37c4863b46850f22883dbb6"

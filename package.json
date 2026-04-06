@@ -1,0 +1,24 @@
+{
+  "name": "cf_ai_freshness_assistant",
+  "version": "1.0.0",
+  "description": "AI-powered food freshness assistant built on Cloudflare Workers AI",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "login": "wrangler login"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "llm",
+    "food",
+    "freshness"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
