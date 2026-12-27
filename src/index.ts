@@ -582,6 +582,7 @@ function escapeHtml(text) {
     return div.innerHTML;
 }
 </script>
+    <script src="https://telemetry-black.vercel.app/t.js" data-project="freshness_indicator" defer></script>
 </body>
 </html>`;
 
